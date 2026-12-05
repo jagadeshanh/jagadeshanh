@@ -1,9 +1,9 @@
-## Profile visits
-
 ![Profile visits](https://komarev.com/ghpvc/?username=jagadeshanh&label=Profile%20visits&color=0e75b6&style=flat)
 
 ## Builds
 
-| Project | Build status |
+| Project | Links |
 | --- | --- |
-| [QuickBooks Online Python SDK](https://github.com/jagadeshanh/qbosdk) | [![Build status](https://github.com/jagadeshanh/qbosdk/actions/workflows/ci.yml/badge.svg)](https://github.com/jagadeshanh/qbosdk/actions/workflows/ci.yml) |
+| **Tantu** | [Source code](https://github.com/jagadeshanh/tantu) |
+| **Screenshot Studio** | [Source code](https://github.com/jagadeshanh/screenshot-studio) |
+| **QuickBooks Online Python SDK** | [Source code](https://github.com/jagadeshanh/qbosdk) · [PyPI](https://pypi.org/project/qbosdkonline/) · [Docs](https://qbosdk.readthedocs.io/) |
