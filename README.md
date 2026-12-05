@@ -1,21 +1,9 @@
-# Hi, I'm Jagadesha NH
+## Profile visits
 
-I'm a software developer in Bengaluru. I work with Python, Django,
-and PostgreSQL to build APIs, integrations, and developer tools.
+![Profile visits](https://komarev.com/ghpvc/?username=jagadeshanh&label=Profile%20visits&color=0e75b6&style=flat)
 
-## Featured project
+## Builds
 
-**QuickBooks Online Python SDK** — An open-source SDK for integrating
-Python applications with QuickBooks Online.
-
-[Source code](https://github.com/jagadeshanh/qbosdk) ·
-[Documentation](https://qbosdk.readthedocs.io)
-
-Install it with `pip install qbosdkonline`.
-
-## What I write about
-
-Backend engineering, building and testing software with AI agents,
-and practical Python examples in Kannada and English.
-
-[Read my articles](https://medium.com/@jagadeshanh)
+| Project | Build status |
+| --- | --- |
+| [QuickBooks Online Python SDK](https://github.com/jagadeshanh/qbosdk) | [![Build status](https://github.com/jagadeshanh/qbosdk/actions/workflows/ci.yml/badge.svg)](https://github.com/jagadeshanh/qbosdk/actions/workflows/ci.yml) |
